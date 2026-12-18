@@ -1,0 +1,1 @@
+El Legado Escamado · Reto 03 · Entrega 1.0.0 · [Inicio](Home) · [Repositorio](https://github.com/dm2-ethazi/Reto3_El_Legado_Escamado) · [Release](https://github.com/dm2-ethazi/Reto3_El_Legado_Escamado/releases/tag/v1.0.0)
